@@ -1,3 +1,4 @@
+// Design a mini ATM interface that Simulates balance inquiry,Deposit and withdrawal using Encapsulation and basics c++ constructs
 #include<iostream>
 #include<string.h>
 using namespace std;
@@ -77,4 +78,5 @@ class ATM{
             }
          }while (choice!=4);
         return 0;
+
     }
